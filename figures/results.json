@@ -1,0 +1,72 @@
+{
+  "setup": {
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "epochs": 10,
+    "passes": 30,
+    "torch": "2.16.0+cpu"
+  },
+  "softmax": {
+    "accuracy": {
+      "mean": 0.9118,
+      "sd": 0.0035
+    },
+    "ece": {
+      "mean": 0.008,
+      "sd": 0.0026
+    },
+    "nll": {
+      "mean": 0.2411,
+      "sd": 0.0084
+    },
+    "ood_auroc": {
+      "entropy": {
+        "mean": 0.6079,
+        "sd": 0.0569
+      }
+    },
+    "error_auroc": {
+      "entropy": {
+        "mean": 0.9082,
+        "sd": 0.004
+      }
+    }
+  },
+  "mc_dropout": {
+    "accuracy": {
+      "mean": 0.9108,
+      "sd": 0.0041
+    },
+    "ece": {
+      "mean": 0.0373,
+      "sd": 0.0047
+    },
+    "nll": {
+      "mean": 0.2584,
+      "sd": 0.0102
+    },
+    "ood_auroc": {
+      "entropy": {
+        "mean": 0.7306,
+        "sd": 0.0711
+      },
+      "mutual_information": {
+        "mean": 0.8441,
+        "sd": 0.0609
+      }
+    },
+    "error_auroc": {
+      "entropy": {
+        "mean": 0.8994,
+        "sd": 0.0029
+      },
+      "mutual_information": {
+        "mean": 0.844,
+        "sd": 0.0084
+      }
+    }
+  }
+}
